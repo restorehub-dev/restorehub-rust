@@ -29,7 +29,7 @@ hmac = "0.12"
 sha2 = "0.10"
 hex = "0.4"
 urlencoding = "2"
-rand = "0.8"
+rand = "0.10"
 axum = { version = "0.8", optional = true, default-features = false }
 
 [dev-dependencies]
